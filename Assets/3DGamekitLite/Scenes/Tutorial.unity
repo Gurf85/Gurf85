@@ -1520,7 +1520,7 @@ Transform:
   m_GameObject: {fileID: 61820307}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 11.188, y: 0.96, z: 71.89}
+  m_LocalPosition: {x: 11.188, y: -23.1, z: 84.8}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -9495,11 +9495,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TriggerMusicOutdoor
   eventRef:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1384661934
+      Data2: 1112894634
+      Data3: -883700291
+      Data4: 1018721693
+    Path: event:/Outdoor
 --- !u!114 &1057606425 stripped
 MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 114558644934599530, guid: 6da6f0b6d8bbde34cb96892720290f99,
@@ -24018,12 +24018,12 @@ PrefabInstance:
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: -3.81
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 56.66
+      value: 83.4
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
@@ -24246,11 +24246,11 @@ MonoBehaviour:
     Path: event:/Indoor
   outdoorRef:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1384661934
+      Data2: 1112894634
+      Data3: -883700291
+      Data4: 1018721693
+    Path: event:/Outdoor
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

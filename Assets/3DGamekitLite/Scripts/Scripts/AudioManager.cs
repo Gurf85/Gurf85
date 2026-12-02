@@ -74,12 +74,14 @@ public class AudioManager : MonoBehaviour
 
     public void Indoor()
     {
+        outdoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
         indoorInstance.start();
         //indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
     }
 
     public void Outdoor()
     {
+        indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
         outdoorInstance.start();
     }
     
