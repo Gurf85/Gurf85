@@ -14,6 +14,8 @@ public class AudioManager : MonoBehaviour
     private Coroutine combatCoroutine;
     public EventReference indoorRef;
     private EventInstance indoorInstance;
+    public EventReference outdoorRef;   
+    private EventInstance outdoorInstance;
     
 
     void Awake() 
@@ -35,6 +37,7 @@ public class AudioManager : MonoBehaviour
     {
       combatInstance = RuntimeManager.CreateInstance(combatRef); 
       indoorInstance = RuntimeManager.CreateInstance(indoorRef);
+      outdoorInstance = RuntimeManager.CreateInstance(outdoorRef);
       //Indoor();
     }
 
@@ -74,6 +77,10 @@ public class AudioManager : MonoBehaviour
         indoorInstance.start();
         //indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
     }
-    
+
+    public void Outdoor()
+    {
+        outdoorInstance.start();
+    }
     
 }
