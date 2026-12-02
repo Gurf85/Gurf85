@@ -12,6 +12,8 @@ public class AudioManager : MonoBehaviour
     public EventReference combatRef;
     private EventInstance combatInstance;
     private Coroutine combatCoroutine;
+    public EventReference indoorRef;
+    private EventInstance indoorInstance;
     
 
     void Awake() 
@@ -20,7 +22,7 @@ public class AudioManager : MonoBehaviour
         {
             Destroy(gameObject);
         }    
-         else if (instance != null || instance != this)
+         else if (instance == null || instance == this)
          {
              instance = this;
              DontDestroyOnLoad(gameObject);
@@ -28,10 +30,6 @@ public class AudioManager : MonoBehaviour
          }
      } 
     
-    
-        
-        
-      
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -67,11 +65,12 @@ public class AudioManager : MonoBehaviour
         yield return new WaitForSeconds(3f);
         combatInstance.stop(STOP_MODE.ALLOWFADEOUT);
         inCombat = false;
-        
-        
-
-
-
     }
+
+    public void Indoor()
+    {
+        
+    }
+    
     
 }
