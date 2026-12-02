@@ -15,6 +15,13 @@ public class TriggerMusicScript : MonoBehaviour
     {
         eventInstance = RuntimeManager.CreateInstance(path: "eventRef");
         eventInstance.start();
+        
+        eventInstance.getPlaybackState(out PLAYBACK_STATE state);
+
+        if (state == PLAYBACK_STATE.PLAYING)
+        {
+            eventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
+        }
     }
 
     void Update()
@@ -26,7 +33,8 @@ public class TriggerMusicScript : MonoBehaviour
     {
         if (other.tag == "Player")
         { 
-            RuntimeManager.PlayOneShotAttached(eventRef, gameObject);
+           
+            AudioManager.instance.Indoor();
         }
     }
     

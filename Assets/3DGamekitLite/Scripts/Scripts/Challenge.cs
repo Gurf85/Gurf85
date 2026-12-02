@@ -1,6 +1,7 @@
 using UnityEngine;
 
 public class Challenge : MonoBehaviour
+//Private int=variabeltyp, age=variabel
 {
     private int age = 10;
     float playerHealth = 100f;

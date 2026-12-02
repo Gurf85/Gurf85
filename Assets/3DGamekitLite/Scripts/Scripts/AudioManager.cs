@@ -33,7 +33,9 @@ public class AudioManager : MonoBehaviour
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-      combatInstance = RuntimeManager.CreateInstance(combatRef);  
+      combatInstance = RuntimeManager.CreateInstance(combatRef); 
+      indoorInstance = RuntimeManager.CreateInstance(indoorRef);
+      //Indoor();
     }
 
     // Update is called once per frame
@@ -69,7 +71,8 @@ public class AudioManager : MonoBehaviour
 
     public void Indoor()
     {
-        
+        indoorInstance.start();
+        //indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
     }
     
     

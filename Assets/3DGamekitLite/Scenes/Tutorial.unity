@@ -3897,7 +3897,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!114 &417725772
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -18708,15 +18708,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4405054866690174, guid: 1fac0dae54de3224181696b709bb4d66, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: 22.840012
       objectReference: {fileID: 0}
     - target: {fileID: 4405054866690174, guid: 1fac0dae54de3224181696b709bb4d66, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 1.8800001
+      value: -6.9929976
       objectReference: {fileID: 0}
     - target: {fileID: 4405054866690174, guid: 1fac0dae54de3224181696b709bb4d66, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -4
+      value: 62.059998
       objectReference: {fileID: 0}
     - target: {fileID: 4405054866690174, guid: 1fac0dae54de3224181696b709bb4d66, type: 3}
       propertyPath: m_LocalRotation.w
@@ -23891,17 +23891,17 @@ PrefabInstance:
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 11.97
+      value: 11.48
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.2
+      value: -3.81
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 41.13
+      value: 56.66
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
@@ -23943,6 +23943,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: TriggerMusicEvent
       objectReference: {fileID: 0}
+    - target: {fileID: 6319955050310030427, guid: 68f3047b1643141db81e8695e63c1e8a,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 7797960296489280194, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_Size.x
@@ -23956,7 +23961,7 @@ PrefabInstance:
     - target: {fileID: 7797960296489280194, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_Size.z
-      value: 26.118183
+      value: 22.335392
       objectReference: {fileID: 0}
     - target: {fileID: 7797960296489280194, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
@@ -23971,7 +23976,7 @@ PrefabInstance:
     - target: {fileID: 7797960296489280194, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_Center.z
-      value: 12.559092
+      value: 10.667696
       objectReference: {fileID: 0}
     - target: {fileID: 7797960296489280194, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
@@ -24023,7 +24028,7 @@ PrefabInstance:
     - target: {fileID: 2144423523656291051, guid: ff657a51976a54c04b6aa61cc5a7cea1,
         type: 3}
       propertyPath: m_LocalPosition.x
-      value: 11.35746
+      value: 12.3
       objectReference: {fileID: 0}
     - target: {fileID: 2144423523656291051, guid: ff657a51976a54c04b6aa61cc5a7cea1,
         type: 3}
@@ -24033,7 +24038,7 @@ PrefabInstance:
     - target: {fileID: 2144423523656291051, guid: ff657a51976a54c04b6aa61cc5a7cea1,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 75.259
+      value: 59.2
       objectReference: {fileID: 0}
     - target: {fileID: 2144423523656291051, guid: ff657a51976a54c04b6aa61cc5a7cea1,
         type: 3}
@@ -24105,11 +24110,18 @@ MonoBehaviour:
   soundName: 
   combatRef:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1382365577
+      Data2: 1258768676
+      Data3: -1405171298
+      Data4: 1480429443
+    Path: event:/Combat
+  indoorRef:
+    Guid:
+      Data1: -438465694
+      Data2: 1337591033
+      Data3: -1096868207
+      Data4: -1992244292
+    Path: event:/Indoor
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
