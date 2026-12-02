@@ -9,7 +9,7 @@ public class AudioManager : MonoBehaviour
     public static AudioManager instance;
     private bool inCombat = false;
     public string soundName;
-    private EventReference combatRef;
+    public EventReference combatRef;
     private EventInstance combatInstance;
     private Coroutine combatCoroutine;
     
@@ -50,7 +50,7 @@ public class AudioManager : MonoBehaviour
         {
             inCombat = true;
             combatInstance.start();
-            combatCoroutine = StartCoroutine(combatCoroutine());
+            combatCoroutine = StartCoroutine(CombatCoroutine());
         }
         else
         {

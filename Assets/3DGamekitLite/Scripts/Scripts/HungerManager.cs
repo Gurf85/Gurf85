@@ -44,7 +44,7 @@ public class HungerManager : MonoBehaviour
     }
     private void ResetTimer()
     { 
-        timer = 0.0f;
+        timer = 0.0f;   
     }
 }
 

@@ -5,6 +5,8 @@ using System.Collections;
 public class ExampleBehaviorScript : MonoBehaviour
 {
     private void Update()
+    
+    //Input.GetKeyDown syftar på en tangent. GetComponent gör att vi kommer åt en särskild komponent i Unity (Renderer)
     {
         if (Input.GetKeyDown(KeyCode.R))
         {
