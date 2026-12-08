@@ -16,6 +16,7 @@ public class AudioManager : MonoBehaviour
     private EventInstance indoorInstance;
     public EventReference outdoorRef;   
     private EventInstance outdoorInstance;
+    private EventInstance combatParameter;
     
 
     void Awake() 
@@ -32,7 +33,7 @@ public class AudioManager : MonoBehaviour
          }
      } 
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    // Start is called once before the first execution of Update after the MonoBehaviour is created. Skakar en instans utan att referenser körs.
     void Start()
     {
       combatInstance = RuntimeManager.CreateInstance(combatRef); 
@@ -52,7 +53,8 @@ public class AudioManager : MonoBehaviour
         if (inCombat == false)
         {
             inCombat = true;
-            combatInstance.start();
+            RuntimeManager.StudioSystem.setParameterByName("Combat", 1f);
+            combatInstance.setParameterByName("Combat", 1f);
             combatCoroutine = StartCoroutine(CombatCoroutine());
         }
         else
@@ -68,7 +70,9 @@ public class AudioManager : MonoBehaviour
     private IEnumerator CombatCoroutine()
     {
         yield return new WaitForSeconds(3f);
-        combatInstance.stop(STOP_MODE.ALLOWFADEOUT);
+        //combatInstance.stop(STOP_MODE.ALLOWFADEOUT);
+        RuntimeManager.StudioSystem.setParameterByName("Combat", 0f);
+        combatInstance.setParameterByName("Combat", 0f);
         inCombat = false;
     }
 
