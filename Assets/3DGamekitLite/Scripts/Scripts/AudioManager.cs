@@ -19,6 +19,12 @@ public class AudioManager : MonoBehaviour
     private EventInstance combatParameter;
     private EventInstance gameOverInstance;
     public EventReference gameOver;
+    private EventInstance bossInstance;
+    public EventReference bossRef;
+    
+    [Header("Boss")]
+    public int bossStageValue;
+    public string bossParamName;
     
     
 
@@ -36,7 +42,7 @@ public class AudioManager : MonoBehaviour
          }
      } 
     
-    // Start is called once before the first execution of Update after the MonoBehaviour is created. Skakar en instans utan att referenser körs.
+    // Start is called once before the first execution of Update after the MonoBehaviour is created. Skapar en instans utan att referenser körs.
     void Start()
     {
       combatInstance = RuntimeManager.CreateInstance(combatRef); 
@@ -96,6 +102,21 @@ public class AudioManager : MonoBehaviour
     public void GameOver()
     {
         RuntimeManager.PlayOneShot(gameOver);
+
+        GameObject boss = GameObject.Find("Grenadier");
+        Debug.Log(boss);
     }
+
+    public void Boss()
+    {
+        //play boss 
+    }
+    public void IncementBossStage()
+    {
+        bossStageValue++;
+        bossInstance.setParameterByName(bossParamName, bossStageValue);
+
+    }
+    
     
 }

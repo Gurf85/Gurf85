@@ -24253,11 +24253,11 @@ MonoBehaviour:
     Path: event:/Outdoor
   gameOver:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -1352807663
+      Data2: 1205534880
+      Data3: -1160820302
+      Data4: 343444735
+    Path: event:/GameOver_Stinger
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
