@@ -24018,12 +24018,12 @@ PrefabInstance:
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.8
+      value: -2.2
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
       propertyPath: m_LocalPosition.z
-      value: 83.4
+      value: 47.1
       objectReference: {fileID: 0}
     - target: {fileID: 5027495551015214175, guid: 68f3047b1643141db81e8695e63c1e8a,
         type: 3}
@@ -24134,11 +24134,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TriggerMusicScript
   eventRef:
     Guid:
-      Data1: 1382365577
-      Data2: 1258768676
-      Data3: -1405171298
-      Data4: 1480429443
-    Path: event:/Combat
+      Data1: -438465694
+      Data2: 1337591033
+      Data3: -1096868207
+      Data4: -1992244292
+    Path: event:/Indoor
 --- !u!1001 &4214014417732151884
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -24251,6 +24251,13 @@ MonoBehaviour:
       Data3: -883700291
       Data4: 1018721693
     Path: event:/Outdoor
+  gameOver:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

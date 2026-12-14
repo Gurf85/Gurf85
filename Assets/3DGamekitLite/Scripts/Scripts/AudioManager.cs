@@ -17,6 +17,9 @@ public class AudioManager : MonoBehaviour
     public EventReference outdoorRef;   
     private EventInstance outdoorInstance;
     private EventInstance combatParameter;
+    private EventInstance gameOverInstance;
+    public EventReference gameOver;
+    
     
 
     void Awake() 
@@ -39,6 +42,7 @@ public class AudioManager : MonoBehaviour
       combatInstance = RuntimeManager.CreateInstance(combatRef); 
       indoorInstance = RuntimeManager.CreateInstance(indoorRef);
       outdoorInstance = RuntimeManager.CreateInstance(outdoorRef);
+      gameOverInstance = RuntimeManager.CreateInstance(gameOver);
       //Indoor();
     }
 
@@ -87,6 +91,11 @@ public class AudioManager : MonoBehaviour
     {
         indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
         outdoorInstance.start();
+    }
+
+    public void GameOver()
+    {
+        RuntimeManager.PlayOneShot(gameOver);
     }
     
 }
