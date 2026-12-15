@@ -13,7 +13,7 @@ public class TriggerMusicOutdoor : MonoBehaviour
     private void Start()
         
     {
-        eventInstance = RuntimeManager.CreateInstance(path: "eventRef");
+       /* eventInstance = RuntimeManager.CreateInstance(eventRef);
         eventInstance.start();
         
         eventInstance.getPlaybackState(out PLAYBACK_STATE state);
@@ -21,7 +21,8 @@ public class TriggerMusicOutdoor : MonoBehaviour
         if (state == PLAYBACK_STATE.PLAYING)
         {
             eventInstance.stop(FMOD.Studio.STOP_MODE.ALLOWFADEOUT);
-        }
+            
+        } */
     }
 
     void Update()

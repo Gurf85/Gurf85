@@ -107,9 +107,10 @@ public class AudioManager : MonoBehaviour
         Debug.Log(boss);
     }
 
-    public void Boss()
+    public void PlayBoss()
     {
         //play boss 
+        bossInstance.start();
     }
     public void IncementBossStage()
     {
