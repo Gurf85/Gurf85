@@ -81,4 +81,4 @@ MonoBehaviour:
       Data4: 1863749063
     Path: event:/Boss_Music
   bossStageValue: 0
-  bossParamName: 
+  bossParamName: Boss_Trancition

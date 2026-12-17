@@ -48,6 +48,7 @@ public class AudioManager : MonoBehaviour
       indoorInstance = RuntimeManager.CreateInstance(indoorRef);
       outdoorInstance = RuntimeManager.CreateInstance(outdoorRef);
       gameOverInstance = RuntimeManager.CreateInstance(gameOver);
+      bossInstance = RuntimeManager.CreateInstance(bossRef);
       //Indoor();
     }
 

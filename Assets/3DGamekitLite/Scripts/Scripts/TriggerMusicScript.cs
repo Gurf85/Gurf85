@@ -62,6 +62,10 @@ public class TriggerMusicScript : MonoBehaviour
                     {
                     AudioManager.instance.Outdoor();
                     }
+                else if (eventChoice == ChooseEvent.Boss)
+                {
+                    AudioManager.instance.PlayBoss();
+                }
             }
         }
             
