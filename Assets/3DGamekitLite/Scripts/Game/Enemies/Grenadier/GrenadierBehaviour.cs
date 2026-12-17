@@ -2,6 +2,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.AI;
+using FMOD.Studio;
+using FMODUnity;
 
 namespace Gamekit3D
 {
@@ -130,7 +132,7 @@ namespace Gamekit3D
         {
             m_EnemyController.animator.SetTrigger(hashHitParam);
             m_CoreMaterial.SetColor("_Color2", Color.red);
-            AudioManager.instance.IncementBossStage();
+            AudioManager.instance.IncrementBossStage();
         }
 
         public void Die()

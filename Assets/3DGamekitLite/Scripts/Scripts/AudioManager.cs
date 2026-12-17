@@ -23,7 +23,7 @@ public class AudioManager : MonoBehaviour
     public EventReference bossRef;
     
     [Header("Boss")]
-    public int bossStageValue;
+    public int bossStageValue = 0;
     public string bossParamName;
     
     
@@ -123,11 +123,20 @@ public class AudioManager : MonoBehaviour
     public void PlayBoss()
     {
         //play boss 
-        bossInstance.start();
+        
+        bossInstance.getPlaybackState(out PLAYBACK_STATE state);
+        if (state == PLAYBACK_STATE.STOPPED)
+        {
+            bossInstance.start();
+        }
     }
-    public void IncementBossStage()
+    public void IncrementBossStage()
     {
+        Debug.Log(bossStageValue);
         bossStageValue++;
+        Debug.Log(bossStageValue);
+        bossInstance.getPlaybackState(out PLAYBACK_STATE state);
+        Debug.Log(state);
         bossInstance.setParameterByName(bossParamName, bossStageValue);
 
     }
