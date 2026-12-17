@@ -89,14 +89,26 @@ public class AudioManager : MonoBehaviour
     {
         Debug.Log("Indoor");
         outdoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
-        indoorInstance.start();
+        
+        indoorInstance.getPlaybackState(out PLAYBACK_STATE state);
+        if (state == PLAYBACK_STATE.STOPPED)
+        {
+            indoorInstance.start();
+        }
+      
         //indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
     }
 
     public void Outdoor()
     {
         indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
-        outdoorInstance.start();
+        
+
+        indoorInstance.getPlaybackState(out PLAYBACK_STATE state);
+        if (state == PLAYBACK_STATE.STOPPED)
+        {
+            outdoorInstance.start();
+        }
     }
 
     public void GameOver()

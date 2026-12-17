@@ -2,7 +2,7 @@ using UnityEngine;
 using FMOD.Studio;
 using FMODUnity;
 
-public enum ChoosEvent
+public enum ChooseEvent
 {
     Indoor,
     Outdoor,
@@ -19,9 +19,10 @@ public class TriggerMusicScript : MonoBehaviour
 {
 // EventRefence syftar på ett event i Fmod
 
-    public ChoosEvent eventChoice;
+    public ChooseEvent eventChoice;
     public EventState eventState;
     public int parameterValue;
+    [ParamRef] public string parameterName;
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     private void Start()
@@ -45,14 +46,26 @@ public class TriggerMusicScript : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
-        if (other.tag == "Player" && eventChoice == ChoosEvent.Indoor)
-        { 
-            AudioManager.instance.Indoor();
-        }
-        else if (other.tag == "Player" && eventChoice == ChoosEvent.Outdoor)
+        if (other.tag == "Player")
         {
-            AudioManager.instance.Outdoor();
+            if (eventState == EventState.SetParameter)
+            {
+                RuntimeManager.StudioSystem.setParameterByName(parameterName, parameterValue);
+            }
+            else if (eventState == EventState.Play)
+            {
+                if (eventChoice == ChooseEvent.Indoor)
+                {
+                    AudioManager.instance.Indoor();
+                }
+                else if (eventChoice == ChooseEvent.Outdoor)
+                    {
+                    AudioManager.instance.Outdoor();
+                    }
+            }
         }
+            
+        
     }
     
 
