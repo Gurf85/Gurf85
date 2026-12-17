@@ -87,6 +87,7 @@ public class AudioManager : MonoBehaviour
 
     public void Indoor()
     {
+        Debug.Log("Indoor");
         outdoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
         indoorInstance.start();
         //indoorInstance.stop(STOP_MODE.ALLOWFADEOUT);
