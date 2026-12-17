@@ -7,7 +7,7 @@ public class AudioManagerSpawner : MonoBehaviour
     void Start()
     {
 
-        if (audioManagerPrefab == null)
+        if (AudioManager.instance == null)
         {
             GameObject audioManager = Instantiate(audioManagerPrefab);
             Destroy(this.gameObject);   
