@@ -138,7 +138,9 @@ namespace Gamekit3D
         public void Die()
         {
             m_EnemyController.animator.SetTrigger(hashDeathParam);
+            RuntimeManager.StudioSystem.setParameterByName("Defeat", 1f);
         }
+        
 
         public void ActivateShield()
         {
