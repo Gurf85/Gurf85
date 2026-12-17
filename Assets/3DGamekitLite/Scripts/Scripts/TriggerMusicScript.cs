@@ -18,7 +18,6 @@ public enum EventState
 public class TriggerMusicScript : MonoBehaviour
 {
 // EventRefence syftar på ett event i Fmod
-    
 
     public ChoosEvent eventChoice;
     public EventState eventState;
@@ -48,7 +47,6 @@ public class TriggerMusicScript : MonoBehaviour
     {
         if (other.tag == "Player" && eventChoice == ChoosEvent.Indoor)
         { 
-           
             AudioManager.instance.Indoor();
         }
         else if (other.tag == "Player" && eventChoice == ChoosEvent.Outdoor)

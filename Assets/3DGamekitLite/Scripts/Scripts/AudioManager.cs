@@ -34,11 +34,10 @@ public class AudioManager : MonoBehaviour
         {
             Destroy(gameObject);
         }    
-         else if (instance == null || instance == this)
+         else
          {
              instance = this;
              DontDestroyOnLoad(gameObject);
-
          }
      } 
     

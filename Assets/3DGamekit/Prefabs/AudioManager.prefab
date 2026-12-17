@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2144423523656291051}
+  - component: {fileID: 6582470376266623174}
   m_Layer: 0
   m_Name: AudioManager
   m_TagString: Untagged
@@ -31,3 +32,53 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6582470376266623174
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6589375008452438191}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2889af86279ec416f97aed1ba1e40b4a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioManager
+  soundName: 
+  combatRef:
+    Guid:
+      Data1: 1382365577
+      Data2: 1258768676
+      Data3: -1405171298
+      Data4: 1480429443
+    Path: event:/Combat
+  indoorRef:
+    Guid:
+      Data1: -438465694
+      Data2: 1337591033
+      Data3: -1096868207
+      Data4: -1992244292
+    Path: event:/Indoor
+  outdoorRef:
+    Guid:
+      Data1: 1384661934
+      Data2: 1112894634
+      Data3: -883700291
+      Data4: 1018721693
+    Path: event:/Outdoor
+  gameOver:
+    Guid:
+      Data1: -1352807663
+      Data2: 1205534880
+      Data3: -1160820302
+      Data4: 343444735
+    Path: event:/GameOver_Stinger
+  bossRef:
+    Guid:
+      Data1: 1411689399
+      Data2: 1209433983
+      Data3: 2091424405
+      Data4: 1863749063
+    Path: event:/Boss_Music
+  bossStageValue: 0
+  bossParamName: 
